@@ -1,0 +1,4 @@
+Python is a programming language widely used for data analysis and web development.
+Flask is a lightweight web framework written in Python.
+Machine learning allows computers to learn from data.
+Artificial Intelligence helps systems to think and make decisions like humans.
